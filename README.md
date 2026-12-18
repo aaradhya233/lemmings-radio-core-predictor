@@ -36,11 +36,21 @@ python app.py
 
 Then open the local address Gradio prints (usually http://127.0.0.1:7860). The `spaces` package is only needed on Hugging Face; the app runs without it.
 
-## Files
+## Repository structure
 
-- `app.py`: the Gradio app and the model
-- `confirmed_5ghz.py`: the transcribed 5 GHz values with the paper citation
-- `lemmings_real_catalog.csv`: the 1.5 GHz per-galaxy catalogue (280 galaxies, checked against LeMMINGs III Table A1)
+```
+├── app.py                      the Gradio app and the model
+│                                 · catalogue loading, galaxy shape from the Hubble type (jet marker removed)
+│                                 · logistic regression on optical inputs, out-of-fold scores (5-fold CV)
+│                                 · Isolation Forest for galaxies off the mass-[OIII] pattern
+│                                 · charts (Tufte style), galaxy look-up, top-15 candidate list, 5 GHz notes
+├── lemmings_real_catalog.csv   1.5 GHz per-galaxy catalogue: 280 galaxies from LeMMINGs III Table A1,
+│                                 checked row by row (nuclear type, black-hole mass, [OIII], radio detection, core)
+├── confirmed_5ghz.py           5 GHz values transcribed from LeMMINGs VII, with the paper citation
+├── requirements.txt            gradio, pandas, numpy, scikit-learn, plotly, spaces (Hugging Face)
+├── LICENSE                     MIT
+└── README.md
+```
 
 ## Credits
 

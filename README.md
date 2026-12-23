@@ -13,13 +13,13 @@ Some nearby galaxies have a compact radio source at their centre, the radio sign
 ```
 ├── app.py                            the Gradio app and the model
 │                                       · galaxy shape from the Hubble type (radio jet marker removed)
-│                                       · logistic regression, every galaxy scored by a model that never saw it
+│                                       · logistic regression, each galaxy scored unseen
 │                                       · galaxy look-up, disagreement lists, charts, 5 GHz notes
 ├── lemmings_real_catalog.csv         1.5 GHz catalogue: 280 galaxies from LeMMINGs III, Table A1
 ├── confirmed_5ghz.py                 5 GHz values transcribed from LeMMINGs VII, with the citation
 │
 ├── checks/
-│   └── compare_models.py             fair model comparison: nested cross-validation, paired test, label shuffling
+│   └── compare_models.py             fair comparison of four models, with a leak check
 ├── tools/
 │   └── make_figures.py               the figures and output files below
 │

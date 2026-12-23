@@ -1,0 +1,15 @@
+{
+  "galaxies": 280,
+  "cores_found": 106,
+  "roc_auc_5fold_x10": {
+    "mean": 0.767,
+    "sd": 0.058
+  },
+  "roc_auc_out_of_fold": 0.769,
+  "at_50_percent": {
+    "neither": 133,
+    "expected and found": 74,
+    "expected, not found": 41,
+    "found, not expected": 32
+  }
+}

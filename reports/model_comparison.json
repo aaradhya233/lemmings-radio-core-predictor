@@ -1,0 +1,43 @@
+{
+  "outer_splits": 30,
+  "roc_auc": {
+    "Random forest, mass + [OIII]": {
+      "mean": 0.72,
+      "sd": 0.066
+    },
+    "Random forest, all optical inputs": {
+      "mean": 0.76,
+      "sd": 0.062
+    },
+    "Logistic, mass + [OIII]": {
+      "mean": 0.756,
+      "sd": 0.075
+    },
+    "Logistic, all optical inputs (app)": {
+      "mean": 0.766,
+      "sd": 0.063
+    }
+  },
+  "against_baseline": {
+    "Random forest, all optical inputs": {
+      "gain": 0.04,
+      "better_in": 0.833,
+      "p": 0.0453
+    },
+    "Logistic, mass + [OIII]": {
+      "gain": 0.035,
+      "better_in": 0.9,
+      "p": 0.016
+    },
+    "Logistic, all optical inputs (app)": {
+      "gain": 0.046,
+      "better_in": 0.933,
+      "p": 0.0348
+    }
+  },
+  "label_shuffling": {
+    "real": 0.746,
+    "shuffled_mean": 0.501,
+    "p": 0.0033
+  }
+}

@@ -1,0 +1,281 @@
+galaxy_id,nuclear_type,galaxy_shape,log_bh_mass,log_oiii_lum,model_likelihood,core_found,result
+NGC 4151,Seyfert,early spiral,7.81,41.74,0.97,True,expected and found
+NGC 1275,LINER,other,8.98,41.61,0.968,True,expected and found
+NGC 5548,Seyfert,lenticular,7.7,41.6,0.959,True,expected and found
+NGC 2273,Seyfert,early spiral,7.61,40.43,0.957,True,expected and found
+NGC 315,LINER,elliptical,8.92,39.43,0.947,True,expected and found
+NGC 2832,LINER,elliptical,9.03,39.05,0.938,True,expected and found
+NGC 5273,Seyfert,lenticular,6.61,39.82,0.935,False,"expected, not found"
+NGC 3646,LINER,other,7.66,39.15,0.934,False,"expected, not found"
+NGC 1167,LINER,lenticular,8.27,40.17,0.921,True,expected and found
+NGC 3516,Seyfert,lenticular,7.96,40.8,0.916,True,expected and found
+NGC 3884,LINER,lenticular,8.2,40.2,0.915,True,expected and found
+NGC 777,LINER,elliptical,8.97,38.38,0.912,True,expected and found
+NGC 410,LINER,elliptical,8.84,39.32,0.911,True,expected and found
+NGC 3998,LINER,lenticular,8.93,39.56,0.911,True,expected and found
+NGC 266,LINER,early spiral,8.37,39.43,0.91,True,expected and found
+NGC 3185,Seyfert,lenticular,6.51,39.44,0.909,False,"expected, not found"
+NGC 2342,HII,other,7.6,39.71,0.895,True,expected and found
+NGC 2655,LINER,lenticular,7.74,39.44,0.885,True,expected and found
+NGC 4125,LINER,elliptical,8.35,38.71,0.883,False,"expected, not found"
+NGC 4026,LINER,lenticular,8.26,,0.876,False,"expected, not found"
+NGC 3735,Seyfert,late spiral,7.51,39.88,0.874,True,expected and found
+NGC 4589,LINER,elliptical,8.33,38.78,0.872,True,expected and found
+NGC 2639,LINER,early spiral,7.94,39.6,0.871,True,expected and found
+NGC 4278,LINER,elliptical,7.96,38.88,0.866,True,expected and found
+NGC 3414,LINER,lenticular,8.4,39.06,0.865,True,expected and found
+NGC 4169,Seyfert,lenticular,7.97,38.99,0.861,False,"expected, not found"
+NGC 2768,LINER,elliptical,7.96,38.61,0.86,True,expected and found
+NGC 3982,Seyfert,early spiral,6.95,39.83,0.856,True,expected and found
+NGC 3193,LINER,elliptical,8.08,38.42,0.852,False,"expected, not found"
+NGC 5322,LINER,elliptical,8.39,38.2,0.851,True,expected and found
+IC 520,LINER,early spiral,7.48,39.03,0.851,False,"expected, not found"
+NGC 4036,LINER,lenticular,7.89,39.16,0.838,True,expected and found
+NGC 2782,HII,early spiral,7.98,40.0,0.831,True,expected and found
+NGC 5353,LINER,lenticular,8.76,38.73,0.825,True,expected and found
+NGC 5395,LINER,early spiral,7.57,38.66,0.824,False,"expected, not found"
+NGC 5354,LINER,lenticular,8.28,38.61,0.824,True,expected and found
+NGC 2841,LINER,early spiral,8.31,38.19,0.822,True,expected and found
+NGC 4143,LINER,lenticular,7.92,38.81,0.821,True,expected and found
+NGC 3190,LINER,early spiral,8.02,38.71,0.812,False,"expected, not found"
+NGC 5631,LINER,lenticular,7.83,38.76,0.808,False,"expected, not found"
+NGC 3898,LINER,early spiral,8.19,38.52,0.807,True,expected and found
+NGC 2859,LINER,lenticular,8.02,38.57,0.8,False,"expected, not found"
+NGC 841,LINER,early spiral,7.73,38.74,0.8,False,"expected, not found"
+NGC 1161,LINER,lenticular,8.58,38.13,0.8,True,expected and found
+NGC 5448,LINER,early spiral,7.3,38.55,0.799,True,expected and found
+NGC 1169,LINER,early spiral,7.96,38.58,0.797,False,"expected, not found"
+NGC 3504,HII,early spiral,7.23,39.88,0.792,True,expected and found
+NGC 5005,LINER,late spiral,8.27,39.41,0.791,True,expected and found
+NGC 5985,LINER,early spiral,7.71,38.76,0.791,True,expected and found
+NGC 5485,LINER,lenticular,8.19,38.31,0.791,True,expected and found
+NGC 5377,LINER,early spiral,7.84,38.81,0.774,True,expected and found
+NGC 5033,LINER,late spiral,7.64,39.34,0.772,True,expected and found
+NGC 4274,LINER,early spiral,6.86,38.49,0.765,False,"expected, not found"
+NGC 7331,LINER,early spiral,8.02,38.3,0.765,False,"expected, not found"
+UGC 3714,HII,other,6.99,38.49,0.763,False,"expected, not found"
+NGC 2787,LINER,lenticular,7.61,38.37,0.759,True,expected and found
+NGC 5371,LINER,late spiral,7.94,39.03,0.758,False,"expected, not found"
+NGC 4750,LINER,early spiral,7.46,38.76,0.755,True,expected and found
+NGC 6482,LINER,elliptical,8.9,,0.753,True,expected and found
+NGC 7217,LINER,early spiral,7.52,38.31,0.749,True,expected and found
+NGC 4565,Seyfert,early spiral,7.46,38.22,0.748,True,expected and found
+NGC 6703,LINER,lenticular,7.95,38.46,0.746,True,expected and found
+NGC 4111,LINER,lenticular,7.6,38.65,0.746,True,expected and found
+NGC 2985,LINER,early spiral,7.52,38.69,0.745,True,expected and found
+NGC 5905,HII,early spiral,7.89,39.03,0.743,False,"expected, not found"
+NGC 3031,LINER,early spiral,7.81,37.72,0.742,True,expected and found
+NGC 7798,HII,other,6.42,38.64,0.739,True,expected and found
+NGC 4138,LINER,lenticular,7.25,38.75,0.736,False,"expected, not found"
+NGC 5656,LINER,early spiral,7.19,37.99,0.73,False,"expected, not found"
+NGC 3301,LINER,lenticular,7.41,38.3,0.729,True,expected and found
+NGC 4725,Seyfert,early spiral,7.51,38.51,0.729,False,"expected, not found"
+NGC 6340,LINER,lenticular,7.56,38.31,0.728,True,expected and found
+NGC 3941,Seyfert,lenticular,7.42,38.52,0.723,True,expected and found
+NGC 3147,LINER,late spiral,8.29,39.54,0.722,True,expected and found
+NGC 4102,HII,early spiral,7.89,39.1,0.721,True,expected and found
+NGC 4203,LINER,lenticular,7.82,38.28,0.719,True,expected and found
+NGC 4494,LINER,elliptical,7.57,37.35,0.717,True,expected and found
+NGC 2685,LINER,lenticular,6.59,38.41,0.717,False,"expected, not found"
+NGC 3642,LINER,late spiral,7.42,38.96,0.713,False,"expected, not found"
+NGC 4051,Seyfert,late spiral,6.1,40.17,0.713,True,expected and found
+NGC 1961,LINER,late spiral,8.29,39.11,0.712,True,expected and found
+NGC 3675,LINER,early spiral,7.26,37.79,0.711,True,expected and found
+NGC 4346,LINER,lenticular,7.59,37.88,0.701,False,"expected, not found"
+NGC 2681,LINER,lenticular,7.07,38.37,0.697,True,expected and found
+NGC 3945,LINER,lenticular,6.94,38.39,0.69,True,expected and found
+NGC 3245,HII,lenticular,8.38,38.7,0.688,True,expected and found
+NGC 3665,HII,lenticular,8.76,38.28,0.663,True,expected and found
+NGC 3034,HII,irregular,7.37,38.33,0.646,False,"expected, not found"
+NGC 4258,Seyfert,late spiral,7.58,38.76,0.643,True,expected and found
+NGC 5866,LINER,lenticular,7.84,37.5,0.642,True,expected and found
+NGC 5012,LINER,late spiral,7.52,38.58,0.641,False,"expected, not found"
+NGC 972,HII,early spiral,6.97,38.64,0.63,True,expected and found
+NGC 2543,HII,early spiral,7.12,38.55,0.617,False,"expected, not found"
+NGC 6503,LINER,late spiral,6.3,,0.616,False,"expected, not found"
+NGC 812,HII,lenticular,7.25,38.68,0.613,False,"expected, not found"
+NGC 2146,HII,early spiral,7.33,38.36,0.609,True,expected and found
+NGC 4314,LINER,early spiral,6.91,37.75,0.606,False,"expected, not found"
+NGC 4013,LINER,early spiral,6.67,37.36,0.603,False,"expected, not found"
+NGC 2683,LINER,early spiral,7.38,37.06,0.594,True,expected and found
+NGC 5055,LINER,late spiral,8.92,37.44,0.592,False,"expected, not found"
+NGC 7817,HII,late spiral,6.21,39.29,0.585,False,"expected, not found"
+NGC 2977,HII,early spiral,7.0,38.2,0.584,False,"expected, not found"
+NGC 5194,Seyfert,late spiral,6.85,38.91,0.58,True,expected and found
+NGC 6951,LINER,late spiral,6.93,38.69,0.579,True,expected and found
+NGC 3254,Seyfert,late spiral,7.21,38.6,0.576,False,"expected, not found"
+NGC 2268,HII,late spiral,7.55,39.27,0.573,False,"expected, not found"
+NGC 4826,LINER,early spiral,6.85,37.92,0.568,True,expected and found
+NGC 4736,LINER,early spiral,7.12,37.33,0.566,True,expected and found
+NGC 5678,HII,early spiral,7.42,38.27,0.566,False,"expected, not found"
+NGC 3583,HII,early spiral,7.4,38.26,0.563,False,"expected, not found"
+NGC 2336,LINER,late spiral,7.18,38.2,0.559,False,"expected, not found"
+NGC 5383,HII,early spiral,6.86,38.07,0.557,False,"expected, not found"
+UGC 3828,HII,early spiral,6.39,38.84,0.55,True,expected and found
+NGC 4369,HII,early spiral,6.34,38.83,0.539,True,expected and found
+IC 356,HII,early spiral,7.7,37.57,0.515,True,expected and found
+NGC 5982,ALG,elliptical,8.44,38.55,0.5,False,neither
+NGC 1186,HII,late spiral,7.24,38.95,0.499,True,"found, not expected"
+NGC 3486,Seyfert,late spiral,6.17,37.93,0.491,False,neither
+NGC 3600,HII,early spiral,5.7,38.21,0.49,False,neither
+NGC 3718,LINER,early spiral,7.72,37.41,0.486,True,"found, not expected"
+IC 1727,LINER,late spiral,7.47,37.34,0.484,False,neither
+NGC 818,HII,late spiral,7.64,38.46,0.476,False,neither
+NGC 4800,HII,early spiral,7.02,37.62,0.469,False,neither
+NGC 2366,HII,irregular,,,0.467,False,neither
+NGC 3043,HII,early spiral,5.77,38.08,0.462,False,neither
+NGC 6217,HII,late spiral,6.3,39.25,0.461,True,"found, not expected"
+NGC 783,HII,late spiral,6.94,38.81,0.452,False,neither
+NGC 5297,LINER,late spiral,6.07,38.22,0.441,False,neither
+NGC 5879,LINER,late spiral,6.62,37.89,0.439,True,"found, not expected"
+NGC 4448,HII,early spiral,7.24,37.34,0.437,False,neither
+NGC 4245,HII,lenticular,7.19,37.36,0.435,False,neither
+NGC 3448,HII,irregular,5.73,39.48,0.424,True,"found, not expected"
+NGC 4793,HII,late spiral,4.61,38.84,0.424,False,neither
+NGC 7640,HII,other,5.64,36.84,0.422,False,neither
+NGC 2964,HII,late spiral,6.73,38.71,0.418,True,"found, not expected"
+NGC 3953,LINER,late spiral,7.33,37.9,0.417,False,neither
+NGC 3726,HII,early spiral,5.38,37.8,0.413,False,neither
+NGC 404,LINER,lenticular,5.65,37.16,0.413,False,neither
+NGC 1156,HII,irregular,5.13,39.15,0.412,False,neither
+NGC 4291,ALG,elliptical,8.99,,0.404,False,neither
+NGC 4214,HII,irregular,5.76,38.71,0.403,False,neither
+NGC 4136,HII,elliptical,5.25,37.39,0.401,False,neither
+NGC 3738,HII,irregular,5.68,37.77,0.401,False,neither
+NGC 5557,ALG,elliptical,8.81,,0.393,False,neither
+UGC 4028,HII,late spiral,6.54,38.88,0.387,True,"found, not expected"
+NGC 2750,HII,late spiral,5.79,39.2,0.383,False,neither
+NGC 4041,HII,late spiral,6.83,38.24,0.374,True,"found, not expected"
+NGC 4914,ALG,elliptical,8.33,,0.372,False,neither
+NGC 3613,ALG,elliptical,8.3,,0.37,False,neither
+NGC 2537,HII,late spiral,6.11,38.72,0.366,False,neither
+NGC 5676,HII,late spiral,7.19,37.96,0.366,False,neither
+NGC 3813,HII,early spiral,6.35,37.59,0.366,False,neither
+NGC 3319,LINER,late spiral,6.68,37.07,0.361,False,neither
+NGC 3348,ALG,elliptical,8.42,,0.36,True,"found, not expected"
+NGC 3079,LINER,late spiral,6.4,37.67,0.353,True,"found, not expected"
+NGC 4648,ALG,elliptical,8.33,,0.351,False,neither
+NGC 6207,HII,late spiral,6.78,38.3,0.351,False,neither
+NGC 5195,LINER,irregular,7.31,37.84,0.35,True,"found, not expected"
+NGC 2634,ALG,elliptical,7.96,,0.347,True,"found, not expected"
+NGC 3310,HII,late spiral,6.7,38.43,0.343,True,"found, not expected"
+NGC 3003,HII,late spiral,5.49,38.9,0.339,False,neither
+NGC 2276,HII,late spiral,6.61,38.17,0.336,False,neither
+NGC 3073,HII,lenticular,5.12,38.02,0.336,False,neither
+NGC 4414,LINER,late spiral,7.19,36.46,0.336,False,neither
+NGC 2748,HII,late spiral,7.65,37.83,0.333,False,neither
+NGC 3917,LINER,early spiral,5.23,36.9,0.329,False,neither
+NGC 4162,HII,late spiral,6.44,38.44,0.327,False,neither
+NGC 224,ALG,early spiral,7.84,,0.326,False,neither
+NGC 3344,HII,late spiral,6.38,38.24,0.323,False,neither
+NGC 3162,HII,late spiral,6.72,38.04,0.322,False,neither
+NGC 6702,ALG,elliptical,7.88,,0.311,True,"found, not expected"
+NGC 3359,HII,late spiral,6.86,37.93,0.31,False,neither
+NGC 4460,HII,lenticular,5.31,38.09,0.307,False,neither
+NGC 3690,HII,irregular,5.62,37.04,0.307,False,neither
+NGC 3652,HII,late spiral,5.92,38.51,0.306,False,neither
+NGC 5308,ALG,lenticular,8.51,,0.304,False,neither
+NGC 3780,LINER,late spiral,6.73,37.43,0.299,False,neither
+NGC 3395,HII,late spiral,6.86,37.93,0.295,False,neither
+NGC 3610,ALG,elliptical,7.75,,0.293,False,neither
+NGC 278,HII,early spiral,5.62,37.47,0.289,True,"found, not expected"
+NGC 5473,ALG,lenticular,8.3,,0.288,False,neither
+NGC 3877,HII,late spiral,6.66,37.86,0.286,False,neither
+NGC 3294,HII,late spiral,5.92,38.33,0.284,False,neither
+NGC 4395,Seyfert,late spiral,4.57,38.35,0.283,True,"found, not expected"
+NGC 4656,HII,late spiral,6.31,37.93,0.283,False,neither
+NGC 890,ALG,lenticular,8.22,,0.282,False,neither
+NGC 2715,HII,late spiral,6.63,37.79,0.279,False,neither
+NGC 4100,HII,late spiral,6.43,37.95,0.278,True,"found, not expected"
+NGC 697,HII,late spiral,6.42,37.86,0.276,False,neither
+NGC 3556,HII,late spiral,6.52,37.62,0.267,False,neither
+NGC 4220,LINER,lenticular,7.01,36.19,0.266,True,"found, not expected"
+NGC 4157,HII,early spiral,6.74,36.96,0.265,False,neither
+NGC 5660,HII,late spiral,6.05,38.1,0.265,False,neither
+NGC 3992,LINER,late spiral,7.51,37.1,0.263,False,neither
+NGC 2776,HII,late spiral,5.63,38.32,0.261,False,neither
+NGC 507,ALG,lenticular,8.88,,0.257,True,"found, not expected"
+NGC 7080,HII,early spiral,6.84,,0.256,True,"found, not expected"
+NGC 6643,HII,late spiral,6.84,37.52,0.25,False,neither
+NGC 221,ALG,elliptical,6.36,,0.249,False,neither
+NGC 4150,LINER,lenticular,5.94,35.83,0.243,False,neither
+NGC 3893,HII,late spiral,6.64,37.44,0.242,False,neither
+NGC 4618,HII,late spiral,5.86,37.97,0.239,False,neither
+NGC 1569,HII,irregular,5.49,36.49,0.239,False,neither
+NGC 2770,HII,late spiral,6.55,37.56,0.237,False,neither
+NGC 2742,HII,late spiral,6.18,37.73,0.236,False,neither
+NGC 891,HII,early spiral,6.37,36.29,0.236,False,neither
+NGC 4088,HII,late spiral,6.79,37.48,0.23,False,neither
+NGC 1003,HII,late spiral,,37.23,0.229,False,neither
+NGC 3949,HII,late spiral,6.57,37.44,0.228,False,neither
+NGC 2950,ALG,lenticular,7.77,,0.228,False,neither
+NGC 205,ALG,elliptical,4.34,,0.228,False,neither
+NGC 672,HII,late spiral,6.15,37.66,0.227,False,neither
+NGC 3631,HII,late spiral,5.48,38.01,0.225,False,neither
+NGC 3963,HII,late spiral,5.36,38.09,0.224,True,"found, not expected"
+NGC 6236,HII,late spiral,5.57,37.93,0.222,False,neither
+NGC 2903,HII,late spiral,7.06,37.35,0.217,False,neither
+NGC 3838,ALG,lenticular,7.52,,0.212,False,neither
+NGC 2300,ALG,lenticular,8.6,,0.212,True,"found, not expected"
+NGC 3430,HII,late spiral,5.72,37.74,0.212,True,"found, not expected"
+NGC 3432,HII,late spiral,5.18,38.0,0.209,True,"found, not expected"
+UGC 6484,HII,late spiral,6.06,37.47,0.208,False,neither
+NGC 4449,HII,irregular,3.91,38.28,0.208,False,neither
+NGC 5112,HII,late spiral,6.05,37.42,0.202,False,neither
+NGC 3729,HII,early spiral,6.45,36.6,0.199,True,"found, not expected"
+NGC 6689,LINER,late spiral,4.57,37.17,0.198,False,neither
+NGC 4183,HII,late spiral,5.06,37.9,0.195,False,neither
+NGC 6654,ALG,lenticular,7.87,,0.194,False,neither
+NGC 4485,HII,irregular,5.78,36.95,0.192,False,neither
+NGC 6412,HII,late spiral,5.71,37.59,0.192,False,neither
+NGC 5585,HII,late spiral,5.41,37.68,0.191,False,neither
+NGC 2549,ALG,lenticular,7.16,,0.19,False,neither
+NGC 7332,ALG,lenticular,7.08,,0.19,False,neither
+NGC 4631,HII,late spiral,6.34,37.12,0.186,False,neither
+NGC 6140,HII,late spiral,5.69,37.52,0.184,False,neither
+IC 467,HII,late spiral,6.15,37.15,0.182,False,neither
+NGC 4251,ALG,lenticular,7.23,,0.18,False,neither
+NGC 925,HII,late spiral,6.34,37.21,0.179,False,neither
+NGC 185,LINER,elliptical,4.1,34.63,0.175,False,neither
+NGC 4217,HII,other,6.76,36.93,0.174,True,"found, not expected"
+NGC 784,HII,late spiral,5.11,37.68,0.174,False,neither
+NGC 959,HII,late spiral,5.47,37.4,0.173,False,neither
+NGC 1023,ALG,lenticular,7.62,,0.17,False,neither
+NGC 7741,HII,late spiral,4.78,37.91,0.167,False,neither
+NGC 6946,HII,late spiral,5.9,37.03,0.163,True,"found, not expected"
+NGC 3077,HII,irregular,4.95,37.15,0.162,True,"found, not expected"
+NGC 4062,HII,late spiral,6.8,36.51,0.161,False,neither
+NGC 5907,HII,late spiral,7.24,36.88,0.157,False,neither
+NGC 6015,HII,late spiral,5.47,37.18,0.157,False,neither
+NGC 3756,HII,late spiral,5.62,37.04,0.156,False,neither
+NGC 3184,HII,late spiral,5.46,37.31,0.155,False,neither
+NGC 4490,HII,late spiral,5.53,37.12,0.155,False,neither
+IC 239,HII,late spiral,6.78,36.93,0.154,False,neither
+NGC 5457,HII,late spiral,6.41,36.99,0.153,False,neither
+NGC 4559,HII,late spiral,5.68,37.01,0.153,False,neither
+NGC 3198,HII,late spiral,5.57,36.97,0.148,True,"found, not expected"
+NGC 3938,HII,late spiral,4.76,37.61,0.143,True,"found, not expected"
+NGC 2541,HII,late spiral,5.81,36.8,0.143,False,neither
+NGC 1560,HII,late spiral,5.03,37.38,0.139,True,"found, not expected"
+NGC 3027,HII,late spiral,4.54,37.69,0.138,False,neither
+NGC 7457,ALG,lenticular,6.95,,0.134,False,neither
+NGC 1058,LINER,late spiral,4.88,35.95,0.134,False,neither
+NGC 5474,HII,late spiral,4.76,37.35,0.132,False,neither
+NGC 3900,ALG,lenticular,7.5,38.35,0.131,False,neither
+NGC 4236,HII,late spiral,6.11,36.24,0.129,False,neither
+IC 342,HII,late spiral,6.41,35.99,0.128,False,neither
+NGC 4145,HII,late spiral,5.33,36.8,0.127,False,neither
+NGC 4096,HII,late spiral,6.52,36.15,0.122,False,neither
+NGC 5523,HII,late spiral,4.82,37.25,0.121,False,neither
+IC 10,HII,irregular,5.11,37.13,0.119,False,neither
+NGC 5204,HII,late spiral,5.32,36.58,0.114,False,neither
+NGC 2403,HII,late spiral,6.26,35.91,0.106,False,neither
+NGC 147,ALG,elliptical,4.28,,0.103,False,neither
+NGC 2976,HII,late spiral,5.14,36.58,0.098,False,neither
+NGC 2500,HII,late spiral,5.61,36.55,0.097,False,neither
+NGC 4242,HII,late spiral,,36.3,0.095,False,neither
+NGC 4144,HII,late spiral,6.15,36.26,0.083,False,neither
+NGC 4605,HII,late spiral,4.57,36.63,0.08,False,neither
+IC 2574,HII,late spiral,5.03,35.55,0.061,False,neither
+NGC 4244,HII,late spiral,5.17,36.05,0.06,True,"found, not expected"
+NGC 598,HII,late spiral,4.2,34.63,0.032,False,neither
